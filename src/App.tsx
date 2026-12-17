@@ -5198,7 +5198,7 @@ export default function App() {
         </div>
         <div className="max-w-7xl mx-auto px-6 border-t border-slate-200 mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-500 font-mono">
           <p>{t('footer.copyright', '© 2026 FreeQRBarcodes. Decoupled and fully verified local-cloud schema.')}</p>
-          <div className="flex flex-wrap gap-4 justify-center">
+          <div className="flex flex-wrap gap-4 justify-center"><a href="https://sellmicrosaas.com/listing/freeqrbarcodes-com-qr-and-barcode-saas/" className="hover:text-indigo-600 hover:font-bold transition-all cursor-pointer">Listed on Sell Micro SaaS</a><span>•</span>
             <a href={locale && locale !== 'en' ? `/${locale}/privacy-policy` : '/privacy-policy'} onClick={(e) => { e.preventDefault(); navigateTo('/privacy-policy'); }} className="text-slate-600 hover:text-indigo-600 transition-colors uppercase tracking-wider font-bold">{t('footer.privacyPolicy', 'Privacy Policy')}</a>
             <span>•</span>
             <a href={locale && locale !== 'en' ? `/${locale}/terms` : '/terms'} onClick={(e) => { e.preventDefault(); navigateTo('/terms'); }} className="text-slate-600 hover:text-indigo-600 transition-colors uppercase tracking-wider font-bold">{t('footer.terms', 'Terms')}</a>
