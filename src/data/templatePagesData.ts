@@ -164,7 +164,7 @@ export const templatePages: TemplatePage[] = [
     seoTitle: "Google Review QR Code Template: Instantly Boost Local SEO Reviews",
     metaDescription: "Increase customer reviews with a custom Google Review QR code template. Route clients directly to your business profile review page.",
     heading: "Google Review Booster QR Code",
-    subheading: "Accelerate your local business rating, drive 5-star Google Maps testimonials, and leapfrog competitors in local search results.",
+    subheading: "Help customers access your Google Maps review page and leave feedback directly from their mobile phones.",
     badge: "Business Growth & SEO",
     heroGradient: "from-blue-500 to-indigo-700",
     qrType: "url",

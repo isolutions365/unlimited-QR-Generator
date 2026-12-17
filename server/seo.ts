@@ -155,8 +155,8 @@ export const blogArticles: Record<string, BlogArticleMeta> = {
     category: 'Small Business Tools'
   },
   'how-to-boost-google-reviews-with-countertop-qr': {
-    title: 'How to 10x Google Reviews with Countertop QR Display Stands',
-    description: 'Learn the exact psychological triggers and technical setup to get satisfied customers to leave 5-star Google Business ratings right at checkout.',
+    title: 'How to Increase Google Reviews with Countertop QR Display Stands',
+    description: 'Learn the technical setup and placement strategies to help customers access your Google Business profile and leave reviews right at checkout.',
     date: '2026-07-15',
     dateModified: '2026-08-27',
     author: 'FreeQRBarcodes',

@@ -73,6 +73,9 @@ export interface DbProject {
   expiryRedirectUrl?: string;
   expiryMessage?: string;
   category?: string;
+  deviceRules?: Record<string, string>;
+  countryRules?: Record<string, string>;
+  timeRules?: any;
 }
 
 export interface DbScan {
@@ -477,7 +480,10 @@ class FirestoreDatabase {
             trackingEnabled: d.status !== 'paused',
             trackingId: d.id,
             expiryDate: d.expiryAt || d.expiryDate,
-            expiryRedirectUrl: d.expiryRedirectUrl || d.expiryUrl
+            expiryRedirectUrl: d.expiryRedirectUrl || d.expiryUrl,
+            deviceRules: d.deviceRules,
+            countryRules: d.countryRules,
+            timeRules: d.timeRules
           } as DbProject;
         }
 
@@ -498,7 +504,10 @@ class FirestoreDatabase {
             trackingEnabled: d.status !== 'paused',
             trackingId: d.shortCode || d.id,
             expiryDate: d.expiryAt || d.expiryDate,
-            expiryRedirectUrl: d.expiryRedirectUrl || d.expiryUrl
+            expiryRedirectUrl: d.expiryRedirectUrl || d.expiryUrl,
+            deviceRules: d.deviceRules,
+            countryRules: d.countryRules,
+            timeRules: d.timeRules
           } as DbProject;
         }
         console.log(`[getProjectByTrackingId] [Step 3] No dynamicQRs found with id or shortCode == "${trackingId}"`);
@@ -525,7 +534,10 @@ class FirestoreDatabase {
             trackingEnabled: d.status !== 'paused',
             trackingId: d.id,
             expiryDate: d.expiryAt || d.expiryDate,
-            expiryRedirectUrl: d.expiryRedirectUrl || d.expiryUrl
+            expiryRedirectUrl: d.expiryRedirectUrl || d.expiryUrl,
+            deviceRules: d.deviceRules,
+            countryRules: d.countryRules,
+            timeRules: d.timeRules
           } as DbProject;
         }
         console.log(`[getProjectByTrackingId] [Step 4] No dynamicQR document exists with ID "${trackingId}"`);
@@ -690,13 +702,27 @@ class FirestoreDatabase {
       const activeDb = getDb();
       const projectRef = doc(activeDb, 'projects', id);
       const snap = await getDoc(projectRef);
+      let updated = false;
+      let newCount = 0;
       if (snap.exists()) {
         const existing = snap.data() as DbProject;
-        const newCount = (existing.scanCount || 0) + 1;
+        newCount = (existing.scanCount || 0) + 1;
         await updateDoc(projectRef, { scanCount: newCount });
-        return newCount;
+        updated = true;
       }
-      return 0;
+      const dynRef = doc(activeDb, 'dynamicQRs', id);
+      const dynSnap = await getDoc(dynRef);
+      if (dynSnap.exists()) {
+        const dynData = dynSnap.data() as any;
+        const currentCount = dynData.analytics?.scanCount || 0;
+        newCount = currentCount + 1;
+        await updateDoc(dynRef, { 
+          'analytics.scanCount': newCount,
+          'analytics.lastScannedAt': new Date().toISOString()
+        });
+        updated = true;
+      }
+      return updated ? newCount : 0;
     } catch (e) {
       console.warn('Firestore incrementProjectScan failed:', e);
       return 0;

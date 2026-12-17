@@ -778,10 +778,10 @@ export default function SEOPage({
               <Star className="w-4 h-4 fill-amber-500 ltr-lock" />
             </div>
             <p className="text-[11px] font-semibold text-slate-800 leading-normal">
-              {t('seo.trustedBy', 'Trusted by over 2490+ creative modern businesses, dining rooms, and local wifi managers globally for styling QR presets.')}
+              {t('seo.trustedBy', 'Free to use with logo and color customization, high-resolution vector export, and no account required for static QR codes.')}
             </p>
             <div className="flex gap-3 text-[10px] text-slate-500 font-mono font-bold ltr-lock">
-              <span>{t('seo.uprate', '99.9% Up-rate')}</span>
+              <span>{t('seo.uprate', 'No Account Required')}</span>
               <span>•</span>
               <span>{t('seo.ultraHdScalable', 'Ultra HD Scalable')}</span>
             </div>

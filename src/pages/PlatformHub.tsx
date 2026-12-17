@@ -59,7 +59,7 @@ export const platformModules: PlatformModule[] = [
     definition: 'QR Analytics refers to the programmatic collection, processing, and visualization of optical scan events, designed to extract business intelligence from offline-to-online transitions.',
     stats: [
       { label: 'Redirection Processing Latency', value: '< 15ms', source: 'Edge Worker Benchmark' },
-      { label: 'Anonymized Telemetry Capacity', value: '100M+ scans/day', source: 'Database Load Simulations' },
+      { label: 'Scan Tracking Architecture', value: 'Dynamic Link Analytics', source: 'Real-time event logging' },
       { label: 'Geographic Location Resolution', value: 'City/Region Level', source: 'IP-to-Country DB API' }
     ],
     quickFacts: [
@@ -342,8 +342,8 @@ export const platformModules: PlatformModule[] = [
     definition: 'Favorite Templates refers to the curated bookmarking and organizing of public and team-created QR layout configurations to maximize deployment efficiency.',
     stats: [
       { label: 'Layout Loading Delay', value: '< 10ms', source: 'Metadata Index' },
-      { label: 'Curated Templates Available', value: '150+ Designs', source: 'Creative Studio Database' },
-      { label: 'Template Scanning Accuracy', value: '100% Guaranteed', source: 'Hardware Scan Lab' }
+      { label: 'Template Library', value: 'Customizable Presets', source: 'Creative Studio' },
+      { label: 'Specification Standard', value: 'ISO/IEC 18004 Compliant', source: 'QR barcode standard' }
     ],
     quickFacts: [
       'Enables fast access to pre-validated templates for retail, real estate, and social campaigns.',
@@ -389,7 +389,7 @@ export const platformModules: PlatformModule[] = [
     definition: 'A Team Workspace is a secure, collaborative environment where multiple team members can manage shared assets and campaigns with clear activity histories.',
     stats: [
       { label: 'Workspace Loading Delay', value: '< 150ms', source: 'Session Sync Benchmark' },
-      { label: 'Concurrent Editor Capacity', value: '100+ members/team', source: 'Concurrency Testing' },
+      { label: 'Team Sharing', value: 'Multi-User Workspaces', source: 'Collaborative Workspace' },
       { label: 'Activity Audit Log Latency', value: 'Real-Time Logging', source: 'Audit Event Pipeline' }
     ],
     quickFacts: [

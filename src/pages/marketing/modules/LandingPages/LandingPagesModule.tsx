@@ -635,7 +635,7 @@ export default function LandingPagesModule() {
                   <div className="w-full max-w-4xl h-[600px] border-4 border-slate-950 rounded-2xl shadow-2xl bg-white overflow-hidden relative flex flex-col">
                     <div className="h-6 bg-slate-950 text-[10px] text-slate-400 px-4 flex items-center gap-2">
                       <div className="w-2.5 h-2.5 bg-red-500 rounded-full" />
-                      <span>https://qrf.gs/p/{activePage.slug}</span>
+                      <span>{buildProductionUrl(`/p/${activePage.slug}`)}</span>
                     </div>
                     <div className="flex-1 overflow-y-auto scrollbar-thin">
                       <LandingPagePreview config={activePage} onFormSubmit={handlePreviewFormSubmit} />

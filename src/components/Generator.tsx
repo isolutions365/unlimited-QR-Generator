@@ -209,7 +209,7 @@ export default function Generator({ initialProject, onProjectChange, className =
           <div className="flex items-center justify-between bg-white dark:bg-slate-800 p-5 rounded-3xl border border-slate-200/80 dark:border-slate-700 shadow-xs">
             <div>
               <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-indigo-50 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-[10px] font-extrabold uppercase tracking-widest border border-indigo-100 dark:border-indigo-800 mb-1">
-                <Zap className="w-3 h-3 text-amber-500" /> Enterprise Engine 4.0
+                <Sparkles className="w-3 h-3 text-amber-500" /> Free to Use • No Account Required
               </span>
               <h1 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight">
                 Free QR & Barcode Generator

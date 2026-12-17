@@ -146,28 +146,28 @@ export default function CompanyPages({
           {/* Key Metrics & Offerings Section */}
           <div className="space-y-4">
             <h2 className="text-xl font-extrabold text-slate-900 tracking-tight">
-              {t('company.metricsTitle', 'What We Offer & Platform Performance')}
+              {t('company.metricsTitle', 'What We Offer & Platform Features')}
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
               <div className="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs space-y-2">
-                <span className="block text-3xl font-black text-indigo-600 font-bold">14K+</span>
-                <span className="block text-xs font-extrabold text-slate-800 tracking-wide uppercase font-mono">{t('company.metric1Title', 'Monthly Campaigns')}</span>
+                <span className="block text-3xl font-black text-indigo-600 font-bold">{t('company.metric1Value', 'Free')}</span>
+                <span className="block text-xs font-extrabold text-slate-800 tracking-wide uppercase font-mono">{t('company.metric1Title', 'Static QR Codes')}</span>
                 <p className="text-[11px] text-slate-500 leading-normal">
-                  {t('company.metric1Desc', 'Businesses trust us to build high-performance vector schemas monthly.')}
+                  {t('company.metric1Desc', 'No account required for static QR codes with unlimited free generation.')}
                 </p>
               </div>
               <div className="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs space-y-2">
-                <span className="block text-3xl font-black text-indigo-600 font-bold">99.9%</span>
-                <span className="block text-xs font-extrabold text-slate-800 tracking-wide uppercase font-mono">{t('company.metric2Title', 'Scan Accuracy')}</span>
+                <span className="block text-3xl font-black text-indigo-600 font-bold">{t('company.metric2Value', 'Vector')}</span>
+                <span className="block text-xs font-extrabold text-slate-800 tracking-wide uppercase font-mono">{t('company.metric2Title', 'Export Formats')}</span>
                 <p className="text-[11px] text-slate-500 leading-normal">
-                  {t('company.metric2Desc', 'Robust Reed-Solomon error correction keeps high scan-rates on all devices.')}
+                  {t('company.metric2Desc', 'PNG, SVG and PDF export options suitable for digital use and commercial printing.')}
                 </p>
               </div>
               <div className="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs space-y-2">
-                <span className="block text-3xl font-black text-indigo-600 font-bold">100%</span>
-                <span className="block text-xs font-extrabold text-slate-800 tracking-wide uppercase font-mono">{t('company.metric3Title', 'Local Encryption')}</span>
+                <span className="block text-3xl font-black text-indigo-600 font-bold">{t('company.metric3Value', 'Private')}</span>
+                <span className="block text-xs font-extrabold text-slate-800 tracking-wide uppercase font-mono">{t('company.metric3Title', 'Local Processing')}</span>
                 <p className="text-[11px] text-slate-500 leading-normal">
-                  {t('company.metric3Desc', 'Your credentials are kept safely encrypted and never leave your sandbox.')}
+                  {t('company.metric3Desc', 'Static barcode data is generated locally in your browser and never leaves your device.')}
                 </p>
               </div>
             </div>

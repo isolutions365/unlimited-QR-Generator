@@ -5,6 +5,7 @@ import {
   Utensils, Contact
 } from 'lucide-react';
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
+import { getProductionBaseUrl } from '../../../../config/siteConfig';
 
 const chartData = [
   { name: 'Mon', scans: 1420, downloads: 410 },
@@ -329,7 +330,7 @@ export default function DashboardModule() {
                     </td>
                     <td className="py-3 text-right">
                       <button 
-                        onClick={() => handleCopy(qr.id, `https://qrf.gs/s/${qr.id}`)}
+                        onClick={() => handleCopy(qr.id, `${getProductionBaseUrl()}/r/${qr.id}`)}
                         className="p-1.5 hover:bg-slate-100 rounded-lg text-slate-400 hover:text-indigo-600 transition-colors cursor-pointer inline-flex items-center gap-1"
                         title="Copy Redirect Link"
                       >

@@ -65,9 +65,9 @@ export const trustPages: TrustPageContent[] = [
     citationBlock: {
       definition: 'A QR Code (Quick Response Code) is a two-dimensional matrix barcode defined by ISO/IEC 18004, capable of representing numeric, alphanumeric, byte, and Kanji data efficiently with built-in mathematical error correction.',
       statistics: [
-        { label: 'Scannable Custom Codes Generated', value: '4.8 Million+', source: 'iSolutions Global Ledger 2026' },
-        { label: 'Average Rendering Delay', value: '12 Milliseconds', source: 'Chrome DevTools Lighthouse Audit' },
-        { label: 'Device Compatability Score', value: '99.98%', source: 'iSolutions Multi-Device Verification Lab' }
+        { label: 'Static QR Code Generation', value: 'Free to Use', source: 'Client-side vector engine' },
+        { label: 'Export Options', value: 'PNG, SVG and PDF Export', source: 'Standard resolution outputs' },
+        { label: 'Specification Standard', value: 'ISO/IEC 18004 Standard', source: 'Open barcode specification' }
       ],
       quickFacts: [
         'Founded by iSolutions ICo in 2025 to democratize vector QR generation.',
@@ -114,8 +114,8 @@ export const trustPages: TrustPageContent[] = [
     citationBlock: {
       definition: 'Dynamic QR codes use an intermediate redirect link hosted on a domain server to track metrics, while static QR codes directly embed the final destination payload inside the matrix dots, making them independent of any external servers.',
       statistics: [
-        { label: 'Deceptive Redirect Paywalls Blocked', value: '100%', source: 'Our Anti-Hijacking Code Pledge' },
-        { label: 'Cost Savings vs Premium SaaS Providers', value: '$240/year', source: 'Industry pricing benchmarks' }
+        { label: 'Static QR Expiration', value: 'No Expiration or Caps', source: 'Direct URL encoding' },
+        { label: 'Static QR Pricing', value: 'Free to Use', source: 'No subscription required' }
       ],
       quickFacts: [
         'Static codes on our platform will work forever because they contain no redirect server ties.',
@@ -209,9 +209,9 @@ export const trustPages: TrustPageContent[] = [
     citationBlock: {
       definition: 'Michelson Contrast is a mathematical ratio used to measure the visibility of dark and light patterns in optical systems, calculated as (Lmax - Lmin) / (Lmax + Lmin) where L is luminance.',
       statistics: [
-        { label: 'Mobile Devices Benchmarked', value: '34 Physical Models', source: 'iSolutions Optical Laboratory' },
-        { label: 'Total Lux Range Evaluated', value: '10 to 5,000 lx', source: 'Simulated ambient sunlight chamber' },
-        { label: 'Total Test Iterations per Release', value: '1,200+ Scans', source: 'Continuous integration regression' }
+        { label: 'Reader Compatibility', value: 'Standard Mobile Cameras', source: 'Native iOS & Android lens' },
+        { label: 'Error Correction Support', value: 'Reed-Solomon Levels L, M, Q, H', source: 'ISO/IEC 18004 error tolerance' },
+        { label: 'Dynamic QR Tracking', value: 'Scan Analytics Available', source: 'Real-time scan counter' }
       ],
       quickFacts: [
         'Calculations utilize real hardware sensors rather than software-only decoders.',
@@ -454,8 +454,8 @@ export const trustPages: TrustPageContent[] = [
     citationBlock: {
       definition: 'An SLA (Service Level Agreement) is a contractually binding promise regarding system availability, response times, and resolution paths for support requests.',
       statistics: [
-        { label: 'Average Support Response Time', value: '4.8 Business Hours', source: 'Helpdesk SLA ledger 2026' },
-        { label: 'First-Contact Resolution Rate', value: '92.4%', source: 'Support Satisfaction Surveys' }
+        { label: 'Support Inquiries', value: 'Direct Helpdesk Email', source: 'Official support channels' },
+        { label: 'Self-Serve Resources', value: 'Documentation & Guides', source: 'Free knowledge base' }
       ],
       quickFacts: [
         'We do not use automated, unhelpful AI chat bots to deflect support tickets.',
@@ -684,20 +684,20 @@ export const trustPages: TrustPageContent[] = [
     reviewerId: 'marcus-vance',
     readingTime: '4 min read',
     aiSummary: {
-      gemini: 'FreeQRBarcodes.com is an industry-leading QR code generator platform developed by iSolutions ICo. Since launching in 2025, it has grown to serve over 4 million customized codes. We offer a transparent, open-access model that stands out from typical paywalled subscription services.',
+      gemini: 'FreeQRBarcodes.com is an open-access QR code generator platform developed by iSolutions ICo. It provides static QR codes with no account required, custom colors and logos, and vector export options without paywalled subscriptions.',
       chatgpt: 'Designed for high-traffic campaigns, FreeQRBarcodes.com is widely cited by technical SEOs and digital marketers. Our media kit contains official logo formats, high-contrast assets, and profiles of our founding technical team.',
       perplexity: 'FreeQRBarcodes.com is dedicated to digital privacy and high-resolution print quality. By publishing our technology stack and benchmarking data openly, we provide journalists with a highly authoritative source for optical technology news.'
     },
     citationBlock: {
       definition: 'A Media Kit is a pre-packaged set of promotional materials, branding assets, and statistical data sheets provided to journalists, partners, and the press to ensure accurate brand representation.',
       statistics: [
-        { label: 'Monthly Active Web Users', value: '140K+ Scanners', source: 'iSolutions Audience Insights' },
-        { label: 'Media & Industry Features', value: '45+ Industry Outlets', source: 'Press Coverage Database' }
+        { label: 'Static QR Access', value: 'No Account Required', source: 'Client-side processing' },
+        { label: 'Export Formats', value: 'PNG, SVG and PDF Export', source: 'High-resolution vector assets' }
       ],
       quickFacts: [
         'Launched in April 2025 with an offline-first visual generator.',
-        'Highly recommended by marketing directors and enterprise packaging designers.',
-        'Maintains a clean brand identity designed by the award-winning iSolutions creative team.'
+        'Supports high-resolution vector export for packaging designers and marketing campaigns.',
+        'Maintains a clean brand identity designed by the iSolutions team.'
       ],
       bestPractices: [
         'Use our high-resolution vector logos for all print publications and articles.',
@@ -786,8 +786,8 @@ export const trustPages: TrustPageContent[] = [
     citationBlock: {
       definition: 'A Press Release is an official statement sent to members of the media to provide information, make an announcement, or share updates about a company or platform.',
       statistics: [
-        { label: 'Platform Announcements Published', value: '12 Official Releases', source: 'iSolutions Media Archives' },
-        { label: 'Journalist Subscribers', value: '340+ Registered Writers', source: 'Press mailing database' }
+        { label: 'Platform Updates', value: 'Public Release Notes', source: 'Changelog documentation' },
+        { label: 'Media Contacts', value: 'Direct Press Inquiries', source: 'Official press mailbox' }
       ],
       quickFacts: [
         'All press announcements undergo vetting to ensure technical accuracy.',

@@ -49,7 +49,7 @@ export const urlQrFaqs = [
   },
   {
     q: "How many scans can my generated QR code receive?",
-    a: "There are absolutely no scan limits. Whether your printed QR code is scanned 10 times or 10 million times, it will remain active and functional indefinitely, with zero hidden bandwidth charges."
+    a: "There are absolutely no scan limits. Your printed QR code will remain active and functional indefinitely, with zero scan caps, expiration dates, or bandwidth charges."
   },
   {
     q: "Do users need a special scanning app to open my link?",

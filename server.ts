@@ -2995,6 +2995,8 @@ Generate the 'payload' matching the precise data schema for the selected categor
   app.get('/qr/:trackingId', handleQRRedirect);
   app.get('/r/:trackingId', handleQRRedirect);
   app.get('/api/r/:trackingId', handleQRRedirect);
+  app.get('/s/:trackingId', handleQRRedirect);
+  app.get('/api/s/:trackingId', handleQRRedirect);
 
 
   // --- SEO ROUTING: SITEMAP & ROBOTS ENFORCEMENTS ---

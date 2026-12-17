@@ -15,6 +15,7 @@ import {
   listUserDynamicQRs 
 } from '../../../../lib/dynamicQRService';
 import { DynamicQR } from '../../../../types';
+import { getProductionBaseUrl } from '../../../../config/siteConfig';
 
 // Pre-defined demo dynamic QRs if user is offline/not logged in
 const DEMO_QRS: DynamicQR[] = [
@@ -178,7 +179,7 @@ export default function DynamicQRModule() {
   };
 
   // Helper to generate redirect URLs
-  const getShortUrl = (id: string) => `https://qrf.gs/s/${id}`;
+  const getShortUrl = (id: string) => `${getProductionBaseUrl()}/r/${id}`;
 
   const copyToClipboard = (text: string, id: string) => {
     navigator.clipboard.writeText(text).catch(() => {});
@@ -841,7 +842,7 @@ export default function DynamicQRModule() {
                         <td className="py-4 px-2">
                           <div className="flex items-center gap-1">
                             <span className="font-mono bg-slate-50 border border-slate-150 px-2 py-0.5 rounded text-slate-700 font-bold text-[10px]">
-                              s/{qr.id}
+                              r/{qr.id}
                             </span>
                             <button 
                               onClick={() => copyToClipboard(shortUrl, qr.id)}
@@ -1035,7 +1036,7 @@ export default function DynamicQRModule() {
                       <div className="flex items-center justify-between gap-1">
                         <span className="text-slate-400 font-bold">Short Link:</span>
                         <div className="flex items-center gap-1 font-mono text-slate-700">
-                          <span>s/{qr.id}</span>
+                          <span>r/{qr.id}</span>
                           <button 
                             onClick={() => copyToClipboard(shortUrl, qr.id)}
                             className="p-1 text-slate-400 hover:text-indigo-600 cursor-pointer"
@@ -1215,7 +1216,7 @@ export default function DynamicQRModule() {
                         }`}
                       />
                       <p className="text-[10px] text-slate-400 mt-1 font-semibold">
-                        This yields link: <code className="font-mono bg-slate-50 px-1 py-0.5 rounded text-indigo-600">qrf.gs/s/&#123;slug&#125;</code>
+                        This yields link: <code className="font-mono bg-slate-50 px-1 py-0.5 rounded text-indigo-600">{getProductionBaseUrl().replace(/^https?:\/\//, '')}/r/&#123;slug&#125;</code>
                       </p>
                     </div>
                   </div>
